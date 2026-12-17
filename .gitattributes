@@ -2,3 +2,5 @@ mujoco_menagerie/**/*.stl filter=lfs diff=lfs merge=lfs -text
 mujoco_menagerie/**/*.obj filter=lfs diff=lfs merge=lfs -text
 mujoco_menagerie/**/*.png filter=lfs diff=lfs merge=lfs -text
 mujoco_menagerie/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+mujoco_menagerie/**/*.STL filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
