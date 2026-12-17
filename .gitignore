@@ -4,4 +4,5 @@
 venv/
 .vscode/
 .idea/
-mujoco_menagerie/
+mujoco_menagerie/*
+!mujoco_menagerie/low_cost_robot_arm/
